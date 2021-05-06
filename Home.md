@@ -4,6 +4,9 @@ The idea is to create a virtual mathematics laboratory.
 
 
 The mathematics that will be represented are the following:
-~ RSA algorithm
-~ Various factorization algorithms
-~ Totient calculator
+* RSA algorithm
+* Diffie-Hellman
+* Elliptic curve diffie hellman
+* Cayley tables
+* Various factorization algorithms
+* Totient calculator
